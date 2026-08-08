@@ -20,7 +20,8 @@ def main():
                 return
 
         screen.fill("black")
-        player.draw(screen)
+        player.update(dt=dt)
+        player.draw(screen=screen)
         pygame.display.flip()
         dt = clock.tick(60) / 1000
 

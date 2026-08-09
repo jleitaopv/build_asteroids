@@ -1,9 +1,18 @@
 [project]
 name = "build-asteroids"
 version = "0.1.0"
-description = "Add your description here"
+description = "An Asteroids clone built with pygame, from the boot.dev guided project"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "pygame==2.6.1",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.2",
+]
+
+[tool.ruff.lint]
+# Local debug timestamps in logger.py are deliberately naive, so DTZ stays off.
+select = ["E", "F", "I", "UP", "B", "RUF"]
